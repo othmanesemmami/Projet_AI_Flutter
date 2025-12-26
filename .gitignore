@@ -1,0 +1,46 @@
+# Environment files
+.env
+.env.*
+secrets.json
+
+# Python (Backend)
+**/__pycache__/
+**/*.py[cod]
+**/*$py.class
+**/.venv/
+**/venv/
+**/env/
+**/bin/
+**/lib/
+**/include/
+**/share/
+**/credit_model.pkl
+
+# Flutter (Frontend)
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/pubspec.lock
+**/.metadata
+**/.idea/
+**/*.iml
+
+# Logs
+*.log
+**/firebase-debug.log
+**/firestore-debug.log
+**/ui-debug.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large data files
+*.pkl
+*.csv
+*.json
+!firebase.json
+!pubspec.json
+!package.json
